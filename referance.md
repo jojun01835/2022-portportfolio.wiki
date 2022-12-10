@@ -40,7 +40,9 @@
 
 [DHT](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=boilmint7&logNo=220928870337)
 
+## 2022 1학기 깃허브 포트폴리오
 
+[git hub 2022 1학기 포트폴리오](https://github.com/jojun01835/2022-portportfolio/blob/main/2022%201%ED%95%99%EA%B8%B0%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/20210996%20%EA%B0%9C%EC%9D%B8%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EC%A1%B0%EC%A4%80%EC%98%81.pdf)
 
 
 
